@@ -1,0 +1,6 @@
+*.csv
+!proxies.example.csv
+.env
+.env.*
+*.env
+__pycache__/

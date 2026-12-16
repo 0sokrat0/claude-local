@@ -1,0 +1,11 @@
+base:
+  - template:debian-13
+vmType: vz
+plain: true
+mounts: []
+ssh:
+  forwardAgent: false
+propagateProxyEnv: false
+cpus: 2
+memory: 4GiB
+disk: 20GiB

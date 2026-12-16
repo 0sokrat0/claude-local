@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+limactl start --tty=false claude-local >&2
+exec limactl shell --workdir / claude-local bash -c 'cd && exec "$HOME/.local/bin/claude-local" "$@"' claude-local "$@"
